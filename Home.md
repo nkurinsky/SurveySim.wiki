@@ -27,4 +27,4 @@ SurveySim can either be run through steering scripts (the pyfits package in pyth
 # Further References
 * [SurveySim Homepage (Stanford)](http://stanford.edu/~kurinsky/SurveySim.html)
 * [IAU Symposium Conference Proceeding on SurveySim (May 2014)](http://arxiv.org/abs/1407.0903)
-* [Undergraduate Honors Thesis on Early Version (April 2014)](https://www.eecs.tufts.edu/~nkurin0a/UndergraduateThesis.pdf)
+* [Undergraduate Honors Thesis on Early Version (April 2014)](http://www.stanford.edu/~kurinsky/Papers/UndergraduateThesis.pdf)
