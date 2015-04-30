@@ -25,6 +25,6 @@ and to fit observations contained in ex_obs.fits,
 SurveySim can either be run through steering scripts (the pyfits package in python is an excellent FITS file interface for updating model files and plotting output) or through the GUI, which allows easy manipulation of the model file and full support for a wide array of filters.
 
 # Further References
-*[SurveySim Homepage (Stanford)](http://stanford.edu/~kurinsky/SurveySim.html)
-*[IAU Symposium Conference Proceeding on SurveySim (May 2014)](http://arxiv.org/abs/1407.0903)
-*[Undergraduate Honors Thesis on Early Version (April 2014)](https://www.eecs.tufts.edu/~nkurin0a/UndergraduateThesis.pdf)
+* [SurveySim Homepage (Stanford)](http://stanford.edu/~kurinsky/SurveySim.html)
+* [IAU Symposium Conference Proceeding on SurveySim (May 2014)](http://arxiv.org/abs/1407.0903)
+* [Undergraduate Honors Thesis on Early Version (April 2014)](https://www.eecs.tufts.edu/~nkurin0a/UndergraduateThesis.pdf)
