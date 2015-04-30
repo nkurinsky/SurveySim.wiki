@@ -8,7 +8,7 @@ Follow the instructions in the README (will elaborate later)
 SurveySim can be run with either two or three input files, depending whether you want to fit an existing survey or simulate a hypothetical survey with fixed evolutionary parameters. We employ the FITS format for easier I/O, file creation, and a more compact data organization. Below are the arguments which may be passed to the executable:
 * -h: Print Help Message
 * -v: Force Verbose Output
-* [ModelFile](ModelFile): Mandatory argument. This file contains the filters, parameters, and simulation settings. 
+* [ModelFile](Home/ModelFile): Mandatory argument. This file contains the filters, parameters, and simulation settings. 
 * SEDFile: Mandatory arguemnt. This file contains the SED library, which 
 * Observations: Band-matched observations corresponding to the filters provided in the modelFile
 * -o Outfile: Each extension contains different information resulting from the fitter and results of the final simulation
