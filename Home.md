@@ -16,11 +16,11 @@ For more information on how to construct or manipulate each file, see the corres
 
 To simulate a survey with given parameters, the command
 
-    `SurveySim model.fits templates.fits -o simulation.fits`
+    SurveySim model.fits templates.fits -o simulation.fits
 
 and to fit observations contained in ex_obs.fits, 
 
-    `SurveySim model.fits templates.fits ex_obs.fits -o fit.fits`
+    SurveySim model.fits templates.fits ex_obs.fits -o fit.fits
 
 SurveySim can either be run through steering scripts (the pyfits package in python is an excellent FITS file interface for updating model files and plotting output) or through the GUI, which allows easy manipulation of the model file and full support for a wide array of filters.
 
